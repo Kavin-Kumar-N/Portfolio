@@ -15,10 +15,15 @@ export default function Experience() {
           </p>
 
           <p className="text-gray-300 mt-3">
-            Working on data analysis, SQL development, Power BI dashboards, KPI
-            reporting, ETL processes, and business intelligence solutions. Also
-            involved in training aspiring data analysts in SQL, Python, Excel,
-            and Power BI through LearnMore Technologies.
+            Working on end-to-end data analytics workflows, including data extraction,
+            profiling, cleaning, transformation, exploratory data analysis, and
+            feature engineering using SQL and Python. Developing interactive Power BI
+            dashboards, DAX measures, data models, and KPI reports to generate
+            meaningful business insights. Working with MySQL databases, Excel,
+            Google Sheets, and multiple data sources. Also involved in developing
+            web-based analytics applications using Streamlit, Flask, and Django.
+            Additionally, delivering technical training in SQL, MySQL, Python,
+            Excel, and Power BI through LearnMore Technologies.
           </p>
         </div>
 
@@ -47,9 +52,13 @@ export default function Experience() {
           <p className="text-gray-400">Arrugam Buildco, Coimbatore</p>
 
           <p className="text-gray-300 mt-3">
-            Worked with sales and marketing datasets, performed data cleaning,
-            reporting, campaign analysis, dashboard development, and business
-            performance tracking using Excel, Google Sheets, and Power BI.
+            Worked with sales, marketing, and business datasets to collect,
+            organize, clean, and analyze data using Microsoft Excel and Google
+            Sheets. Performed data validation, spreadsheet management, report
+            preparation, and campaign performance analysis to identify trends
+            and support business decisions. Developed reports and dashboards
+            using Excel and Power BI to track key performance indicators (KPIs),
+            monitor business performance, and present actionable insights.
           </p>
         </div>
 
